@@ -1,0 +1,60 @@
+{
+  "sistema": "B2 Escalade",
+  "versao": "1.0.0",
+  "fontes": {
+    "usuarios": {
+      "link": "https://docs.google.com/spreadsheets/d/1TRWuw_0HrRx-gjcKnV_L5FuMqCXBd4xMMdTQmyOjUr0/edit?usp=sharing",
+      "colunas": {
+        "usuario": "usuario",
+        "senha": "senha",
+        "ativo": "ativo"
+      }
+    },
+    "logo": {
+      "link": "https://drive.google.com/file/d/1cktsXZbiLe0ra55RltxDTg2_v6aOEu_h/view?usp=sharing",
+      "local": "assets/logo-travelGlobal.png"
+    },
+    "clientes": {
+      "link": "https://docs.google.com/spreadsheets/d/1c7v8vfrr4q3eHJX2woT95Ok-8rE-nCqs5Rn4HS55ec4/edit?usp=sharing",
+      "local": "data/clientes_travelGlobalEscalade.csv"
+    },
+    "base_dados": {
+      "link": "https://docs.google.com/spreadsheets/d/1I06g_r_PDSV_5zgSSmoBG7UKPnAM9pNs/edit?usp=sharing&ouid=105297430151961033695&rtpof=true&sd=true",
+      "padrao_arquivo": "Um único arquivo com todos os anos.",
+      "local_pasta": "data/reservas/",
+      "arquivos_locais": [
+        "reservas_2025-01.csv",
+        "reservas_2025-02.csv",
+        "reservas_2025-03.csv",
+        "reservas_2025-04.csv",
+        "reservas_2025-05.csv",
+        "reservas_2025-06.csv",
+        "reservas_2025-07.csv",
+        "reservas_2025-08.csv",
+        "reservas_2025-09.csv",
+        "reservas_2025-10.csv",
+        "reservas_2025-11.csv",
+        "reservas_2025-12.csv",
+        "reservas_2026-01.csv",
+        "reservas_2026-02.csv",
+        "reservas_2026-03.csv",
+        "reservas_2026-04.csv",
+        "reservas_2026-05.csv",
+        "reservas_2026-06.csv",
+        "reservas_2026-07.csv",
+        "reservas_2026-08.csv",
+        "reservas_2026-09.csv",
+        "reservas_2026-10.csv",
+        "reservas_2026-11.csv"
+      ],
+      "observacao": "Leitura pelo link (base_dados.link). local_pasta/arquivos_locais são apenas contingência para testes."
+    }
+  },
+  "googleApiKey": "",
+  "regras": {
+    "ajustes_valor_total": [
+      "COMMISSION_ADJUSTMENT",
+      "RAV_COMMISSION"
+    ]
+  }
+}
