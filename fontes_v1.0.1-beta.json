@@ -1,0 +1,43 @@
+{
+  "sistema": "B2 Escalade",
+  "versao": "1.0.1-beta",
+  "fontes": {
+    "usuarios": {
+      "link": "https://docs.google.com/spreadsheets/d/1TRWuw_0HrRx-gjcKnV_L5FuMqCXBd4xMMdTQmyOjUr0/edit?usp=sharing",
+      "colunas": {
+        "usuario": "usuario",
+        "senha": "senha",
+        "ativo": "ativo"
+      }
+    },
+    "logo": {
+      "link": "https://drive.google.com/file/d/1cktsXZbiLe0ra55RltxDTg2_v6aOEu_h/view?usp=sharing",
+      "local": "assets/logo-travelGlobal.png"
+    },
+    "clientes": {
+      "link": "https://docs.google.com/spreadsheets/d/1c7v8vfrr4q3eHJX2woT95Ok-8rE-nCqs5Rn4HS55ec4/edit?usp=sharing",
+      "local": "data/clientes_travelGlobalEscalade.csv"
+    },
+    "base_dados": {
+      "link": "https://docs.google.com/spreadsheets/d/1wmIhBo5UF6ba5JuEaG8N2bbGkwpG8yMf/edit?usp=sharing&ouid=105297430151961033695&rtpof=true&sd=true",
+      "padrao_arquivo": "Um único arquivo com todos os anos (reservas_2021_2026.xlsx), uma linha por fechamento: reserva_fechamento = \"data,caixa_id\" e colunas *_caixa_id, *_caixa_criacao e *_caixa_fechamento.",
+      "observacao": "Leitura pelo link (base_dados.link). local é a cópia do mesmo arquivo (pasta data/ ao lado do HTML), usada só se o link não puder ser lido.",
+      "local": [
+        "data/reservas_2021_2026.xlsx"
+      ]
+    },
+    "cartas_credito": {
+      "link": "https://docs.google.com/spreadsheets/d/1Xvdd0NfIPPi7xdUS-82BAA1pKRCi86RU6L5hpE21hwc/edit?usp=sharing",
+      "arquivo": "cartas_de_credito_2021_2026.xlsx",
+      "chave": "carta_id = reserva_pagamento_carta_credito_id",
+      "local": "data/cartas_de_credito_2021_2026.csv"
+    }
+  },
+  "googleApiKey": "",
+  "regras": {
+    "ajustes_valor_total": [
+      "COMMISSION_ADJUSTMENT",
+      "RAV_COMMISSION"
+    ]
+  }
+}
