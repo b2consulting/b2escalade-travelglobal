@@ -1,0 +1,65 @@
+{
+  "sistema": "B2 Escalade",
+  "versao": "1.0.1-beta",
+  "fontes": {
+    "usuarios": {
+      "link": "https://docs.google.com/spreadsheets/d/1TRWuw_0HrRx-gjcKnV_L5FuMqCXBd4xMMdTQmyOjUr0/edit?usp=sharing",
+      "colunas": {
+        "usuario": "usuario",
+        "senha": "senha",
+        "ativo": "ativo"
+      }
+    },
+    "logo": {
+      "link": "https://drive.google.com/file/d/1cktsXZbiLe0ra55RltxDTg2_v6aOEu_h/view?usp=sharing",
+      "local": "assets/logo-travelGlobal.png"
+    },
+    "clientes": {
+      "link": "https://docs.google.com/spreadsheets/d/1c7v8vfrr4q3eHJX2woT95Ok-8rE-nCqs5Rn4HS55ec4/edit?usp=sharing",
+      "local": "data/clientes_travelGlobalEscalade.csv"
+    },
+    "base_dados": {
+      "arquivos": [
+        {
+          "nome": "reservas_2021_2022.xlsx",
+          "periodo": "2021 a 2022",
+          "link": "https://docs.google.com/spreadsheets/d/1UaHCLVjr-pSdcwrO2rqae14q_RyXKqQn/edit?usp=sharing&ouid=105297430151961033695&rtpof=true&sd=true",
+          "local": [
+            "data/reservas_2021_2022.xlsx"
+          ]
+        },
+        {
+          "nome": "reservas_2023_2024.xlsx",
+          "periodo": "2023 a 2024",
+          "link": "https://docs.google.com/spreadsheets/d/14S3iehMfJzo2i6S9QZTaKlyMpx8QB6WS/edit?usp=sharing&ouid=105297430151961033695&rtpof=true&sd=true",
+          "local": [
+            "data/reservas_2023_2024.xlsx"
+          ]
+        },
+        {
+          "nome": "reservas_2025_2026.xlsx",
+          "periodo": "2025 a 2026",
+          "link": "https://docs.google.com/spreadsheets/d/1Tgp4Yd9abAhmxEuKaWZu5918iUmFK-2e/edit?usp=sharing&ouid=105297430151961033695&rtpof=true&sd=true",
+          "local": [
+            "data/reservas_2025_2026.xlsx"
+          ]
+        }
+      ],
+      "padrao_arquivo": "Base dividida por biênio (ano de criação da reserva), todos os arquivos lidos juntos. Uma linha por fechamento: reserva_fechamento = \"data,caixa_id\" e colunas *_caixa_id, *_caixa_criacao e *_caixa_fechamento.",
+      "observacao": "Leitura pelos links (arquivos[].link). local é a cópia de cada arquivo, usada só se o link dele não puder ser lido."
+    },
+    "cartas_credito": {
+      "link": "https://docs.google.com/spreadsheets/d/1Xvdd0NfIPPi7xdUS-82BAA1pKRCi86RU6L5hpE21hwc/edit?usp=sharing",
+      "arquivo": "cartas_de_credito_2021_2026.xlsx",
+      "chave": "carta_id = reserva_pagamento_carta_credito_id",
+      "local": "data/cartas_de_credito_2021_2026.csv"
+    }
+  },
+  "googleApiKey": "",
+  "regras": {
+    "ajustes_valor_total": [
+      "COMMISSION_ADJUSTMENT",
+      "RAV_COMMISSION"
+    ]
+  }
+}
