@@ -1,0 +1,90 @@
+{
+  "sistema": "B2 Escalade",
+  "versao": "1.0.1-beta",
+  "fontes": {
+    "usuario": {
+      "link": "https://docs.google.com/spreadsheets/d/10U65-7k0Yia_rgK-SbAQQ_mfJxV4y0_7/edit?usp=sharing&ouid=105297430151961033695&rtpof=true&sd=true",
+      "colunas": {
+        "usuario": "usuario",
+        "senha": "senha",
+        "ativo": "ativo"
+      },
+      "local": "data/acesso/usuario.csv"
+    },
+    "usuario_parametro": {
+      "link": "https://docs.google.com/spreadsheets/d/1DrWxmMNsGibEYfEEiylIYdo4uav0bpPr2dAp4HKIA5c/edit?usp=sharing",
+      "local": "data/acesso/usuario_parametro.csv"
+    },
+    "usuario_perfil": {
+      "link": "https://docs.google.com/spreadsheets/d/1Bd9Z1-bHk-M9Dc7y84Ck9QhblBivNOJDncicIaOyqLc/edit?usp=sharing",
+      "local": "data/acesso/usuario_perfil.csv"
+    },
+    "usuario_permissao": {
+      "link": "https://docs.google.com/spreadsheets/d/10zZNQG2Q4hkXagocm2OB1q-h1lPIDqRWynNNlB85uzQ/edit?usp=sharing",
+      "local": "data/acesso/usuario_permissao.csv"
+    },
+    "menu": {
+      "link": "https://docs.google.com/spreadsheets/d/1_qOQggOlpJI3AzqDVuWqYgLMiMDMlyBWkXxvNeM0Sg4/edit?usp=sharing",
+      "local": "data/acesso/menu.csv"
+    },
+    "indicador_tipo": {
+      "link": "https://docs.google.com/spreadsheets/d/1Lk7xuW1ct0jsUSQV8BXqtJ5ITXyWU48lWGxkTT7gc0E/edit?usp=sharing",
+      "local": "data/acesso/indicador_tipo.csv"
+    },
+    "indicador_categoria": {
+      "link": "https://docs.google.com/spreadsheets/d/1ZyUwg9x53mKz1MMlYyJnTd1YLaARi8iNTlcLVPWJlxs/edit?usp=sharing",
+      "local": "data/acesso/indicador_categoria.csv"
+    },
+    "logo": {
+      "link": "https://drive.google.com/file/d/1cktsXZbiLe0ra55RltxDTg2_v6aOEu_h/view?usp=sharing",
+      "local": "assets/logo-travelGlobal.png"
+    },
+    "clientes": {
+      "link": "https://docs.google.com/spreadsheets/d/1c7v8vfrr4q3eHJX2woT95Ok-8rE-nCqs5Rn4HS55ec4/edit?usp=sharing",
+      "local": "data/clientes_travelGlobalEscalade.csv"
+    },
+    "base_dados": {
+      "arquivos": [
+        {
+          "nome": "reservas_2021_2022.xlsx",
+          "periodo": "2021 a 2022",
+          "link": "https://docs.google.com/spreadsheets/d/16Ibz7KbjVwj0P6-MeZi6YkcPbEO4AvSt/edit?usp=sharing&ouid=105297430151961033695&rtpof=true&sd=true",
+          "local": [
+            "data/reservas_2021_2022.xlsx"
+          ]
+        },
+        {
+          "nome": "reservas_2023_2024.xlsx",
+          "periodo": "2023 a 2024",
+          "link": "https://docs.google.com/spreadsheets/d/1vUkw_sWgMN4pK5ESqL2ZObZalp_qIfBP/edit?usp=sharing&ouid=105297430151961033695&rtpof=true&sd=true",
+          "local": [
+            "data/reservas_2023_2024.xlsx"
+          ]
+        },
+        {
+          "nome": "reservas_2025_2026.xlsx",
+          "periodo": "2025 a 2026",
+          "link": "https://docs.google.com/spreadsheets/d/1eL8Ont4p-oeXGsLQIUeSfcqaCxeumIHI/edit?usp=sharing&ouid=105297430151961033695&rtpof=true&sd=true",
+          "local": [
+            "data/reservas_2025_2026.xlsx"
+          ]
+        }
+      ],
+      "padrao_arquivo": "Base dividida por biênio (ano de criação da reserva), todos os arquivos lidos juntos. Uma linha por fechamento: reserva_fechamento = \"data,caixa_id\" e colunas *_caixa_id, *_caixa_criacao e *_caixa_fechamento.",
+      "observacao": "Leitura pelos links (arquivos[].link). local é a cópia de cada arquivo, usada só se o link dele não puder ser lido."
+    },
+    "cartas_credito": {
+      "link": "https://docs.google.com/spreadsheets/d/1Xvdd0NfIPPi7xdUS-82BAA1pKRCi86RU6L5hpE21hwc/edit?usp=sharing",
+      "arquivo": "cartas_de_credito_2021_2026.xlsx",
+      "chave": "carta_id = reserva_pagamento_carta_credito_id",
+      "local": "data/cartas_de_credito_2021_2026.csv"
+    }
+  },
+  "googleApiKey": "",
+  "regras": {
+    "ajustes_valor_total": [
+      "COMMISSION_ADJUSTMENT",
+      "RAV_COMMISSION"
+    ]
+  }
+}
